@@ -20,11 +20,8 @@ Once you have installed all the dependencies, open VS Code, go to the bottom lef
 From the drop-down menu choose `Remote - Containers: Open Folder in Container...` and then select the root directory of this repository.
 This will initiate the one time setup of the environment inside an isolated container. 
 
-Once the environment setup has finished you will be prompted with a bash command line inside VS Code terminal, from where you will be able to install the Jekyll dependencies.
+The installation of dependencies should be performed before VS Code returns control to the user. The install command is located in `.devcontainer/devcontainer.json`, under the "postCreateCommand" key.
 
-```cmd
-> bundle install
-```
 ## Debug
 
 Once you have completed the steps above, you can run the documentation website locally, by executing the following command.
